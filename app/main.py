@@ -31,4 +31,6 @@ app.include_router(router)
 def start():
     return {"message": "welcome"}
 
-    
+@app.get("/message")
+def start():
+    return {"message":"hello world"}
